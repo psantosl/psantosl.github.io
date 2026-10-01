@@ -41,6 +41,7 @@ theme = 'Terminal'
     name = "gitmergetool.com"
     description = "Browser-based merge tool for GitHub. Resolve conflicts without leaving the browser."
     icon = "git-merge"
+    logo = "/images/products/gitmergetool.svg"
     status = "active"
     url = "https://gitmergetool.com"
 
@@ -48,6 +49,7 @@ theme = 'Terminal'
     name = "laps.racing"
     description = "Strava for motorsport. Track your lap times and racing performance."
     icon = "flag"
+    logo = "/images/products/laps.svg"
     status = "active"
     url = "https://laps.racing"
 
@@ -55,6 +57,7 @@ theme = 'Terminal'
     name = "rows.life"
     description = "Time tracker and life journal. Born from 16 years of logging every hour."
     icon = "timer"
+    logo = "/images/products/rowslife.svg"
     status = "active"
     url = "https://rows.life"
 
@@ -62,8 +65,17 @@ theme = 'Terminal'
     name = "papervault.io"
     description = "Version control for Word documents. Stop emailing files back and forth."
     icon = "file-text"
+    logo = "/images/products/papervault.svg"
     status = "active"
     url = "https://papervault.io"
+
+  [[params.products]]
+    name = "kanbanwall.ai"
+    description = "Kanban with a human touch. Real faces, a days-open counter on every card, and work-in-progress limits."
+    icon = "kanban"
+    logo = "/images/products/kanbanwall.svg"
+    status = "active"
+    url = "https://kanbanwall.ai"
 
 [menu]
   [[menu.main]]
