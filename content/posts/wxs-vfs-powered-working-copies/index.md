@@ -2,8 +2,6 @@
 title: "wxs: VFS-powered working copies"
 date: 2026-02-14
 draft: false
-_build:
-  list: never
 ---
 <link rel="stylesheet" type="text/css" href="https://unpkg.com/asciinema-player@3.9.0/dist/bundle/asciinema-player.css" />
 
